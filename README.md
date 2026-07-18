@@ -15,7 +15,7 @@ Sign in as an administrator, browse a paginated applicant list with search / fil
 [![TanStack Query](https://img.shields.io/badge/TanStack_Query-FF4154?style=for-the-badge&logo=reactquery&logoColor=white)](https://tanstack.com/query)
 [![React Router](https://img.shields.io/badge/React_Router_v7-CA4245?style=for-the-badge&logo=reactrouter&logoColor=white)](https://reactrouter.com)
 
-**[Live Demo](#)** · **[API Docs](https://infnova-intern.vercel.app/api/docs)** · **[Architecture](#-architecture)** · **[Screenshots](#-screenshots)**
+**[Live Demo](https://infnova-applicant-dashboard.vercel.app/)** · **[API Docs](https://infnova-intern.vercel.app/api/docs)** · **[Architecture](#-architecture)** · **[Screenshots](#-screenshots)**
 
 </div>
 
